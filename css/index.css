@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300&display=swap');
+
+body{
+    font-family: 'Open Sans', sans-serif;
+}
+
+.row{
+    height: 100vh;
+}
+
+svg {
+    width: 100%;
+    visibility: hidden;
+}
+
+h1{
+    text-align: center;
+    color: #f41e26;
+    font-weight: bold;
+    font-size: 36px;
+}
+
+h1 > font{
+    color: #3f3f3f;
+}
+
+h3{
+    max-width: 700px;
+    font-size: 21px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.button {
+	display: block;
+	width: 250px;
+	padding: 15px;
+	margin: 15px auto;
+	border-radius: 10px;
+	background-color: #3f3f3f;
+	color: #ffffff !important;
+	transition: 0.3s;
+	text-decoration: none;
+	text-align: center;
+}
+
+.button:hover {
+	background-color: #f41e26;
+	text-decoration: none;
+}

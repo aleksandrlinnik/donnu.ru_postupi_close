@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css?family=Open+Sans:300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap');
 
 body{
     font-family: 'Open Sans', sans-serif;
@@ -16,7 +16,7 @@ svg {
 h1{
     text-align: center;
     color: #f41e26;
-    font-weight: bold;
+    font-weight: 600;
     font-size: 36px;
 }
 
@@ -29,6 +29,7 @@ h3{
     font-size: 21px;
     margin: 30px auto;
     text-align: center;
+    font-weight: 600;
 }
 
 .button {
@@ -41,7 +42,8 @@ h3{
 	color: #ffffff !important;
 	transition: 0.3s;
 	text-decoration: none;
-	text-align: center;
+    text-align: center;
+    font-weight: 300;
 }
 
 .button:hover {
